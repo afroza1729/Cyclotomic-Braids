@@ -32,8 +32,7 @@ jobs:
 
     - name: Generate pdfs 
       run: |
-            cd /home/runner/work/repo/repo/templats
-            pdflatex my_resume.tex
+            cd main.tex
 
     - name: Commit and push PDFs
       run: |
