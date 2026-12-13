@@ -1,2 +1,7 @@
 - name: GitHub Action for LaTeX
   uses: xu-cheng/latex-action@4.1.0
+- uses: xu-cheng/latex-action@v4
+  with:
+    root_file: |
+      file1.tex
+      file2.tex
